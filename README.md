@@ -18,14 +18,13 @@
 
 <img width="1402" height="748" alt="屏幕截图 2026-11-16 212325" src="https://github.com/user-attachments/assets/50bf545c-45f3-4441-9c0f-3976818fd27c" />
 
-Luncard 是一家总部在香港的多币种支付平台，成立于 2023 年，持有美国 MSB 牌照、香港 MSO 资质和加拿大 MSB 执照。说白了，它是一家有真实合规资质、正经做生意的平台，不是那种"注册一个域名就开搞"的野鸡网站。
+Luncard 是一家总部在香港的多币种支付平台，成立于 2023年。说白了，它是一家有真实合规资质、正经做生意的平台，不是那种"注册一个域名就开搞"的野鸡网站。
 
 它的核心定位是"加密货币用户的日常消费卡"。你可以用 USDT、USDC、BTC、ETH 直接充值，不需要先换成法币。卡片支持 Apple Pay、Google Pay、PayPal、Alipay、WeChat Pay 等主流支付方式，能用于 ChatGPT Plus、Netflix、Spotify、YouTube Premium、Amazon、eBay、Google Cloud、AWS、Vultr 等海外服务的订阅和消费。
 
 > 一句话总结：它是给"持币 + 有海外消费需求"的用户准备的一张入门级 Visa 虚拟卡，开卡门槛低、上手快、覆盖场景广。
 
 注册入口在这里（邀请好友注册可达30%的反佣）：👉 [立即注册 Luncard](https://luncard.com/join?type=invite&id=001Z6xvpCWPwqN)
-
 
 
 ---
@@ -141,9 +140,6 @@ visa虚拟卡注册这件事，难点从来不是"怎么注册"，而是"注册�
 Luncard 的逻辑比较清晰：合规运营、费率透明、场景覆盖全、门槛够低。3U 就能开一张虚拟卡试试水，出问题的成本极低。
 
 目前邀请好友开卡还能返佣，高达30%
-<img width="1629" height="895" alt="1" src="https://github.com/user-attachments/assets/b45d8229-cf65-4ab1-8130-9ee4aaa538a4" />
-
-
 
 
 👉 [点这里注册 Luncard](https://luncard.com/join?type=invite&id=001Z6xvpCWPwqN)
